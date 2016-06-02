@@ -4,6 +4,9 @@
 * `private_or_protected_member_variable_`
 * K&R style braces for control flow, but on their own line for non-control flow (classes, enums, functions)
 ```c++
+#ifndef FOO_H
+#define FOO_H
+
 class foo
 {
 public:
@@ -19,4 +22,7 @@ public:
 private:
     bool i_am_foo_;
 }
+
+#endif
+
 ```
