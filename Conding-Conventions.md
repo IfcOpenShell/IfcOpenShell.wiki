@@ -1,0 +1,19 @@
+* Spaces (4) instead of tabs
+* `CONSTANTS_AND_MACROS`
+* `filenames_namespaces_classes_functions_and_variables`
+* `private_or_protected_member_variable_`
+* K&R style braces for control flow, but on their own line for non-control flow (classes, enums, functions)
+```c++
+class foo
+{
+public:
+    void bar(bool foobar)
+    {
+        if (foobar) {
+            // ...
+        } else {
+            // ...
+        }
+    }
+}
+```
