@@ -7,13 +7,16 @@
 class foo
 {
 public:
-    void bar(bool foobar)
+    void bar(int foo_or_bar)
     {
-        if (foobar) {
+        if (foo_or_bar) {
             // ...
         } else {
             // ...
         }
     }
+
+private:
+    bool i_am_foo_;
 }
 ```
