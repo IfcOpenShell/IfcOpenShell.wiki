@@ -7,7 +7,7 @@
 class foo
 {
 public:
-    void bar(int foo_or_bar)
+    void bar(bool foo_or_bar)
     {
         if (foo_or_bar) {
             // ...
