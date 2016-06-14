@@ -1,4 +1,4 @@
-* no C++11 for now
+* Keep code strictly C++03 for now
 * use similar style for all languages
 * spaces (4) instead of tabs
 * `CONSTANTS_AND_MACROS`
