@@ -4,7 +4,7 @@
 * `CONSTANTS_AND_MACROS`
 * `filenames_namespaces_classes_functions_and_variables`
 * `private_or_protected_member_variable_`
-* K&R style braces for control flow, but on their own line for non-control flow (classes, enums, functions)
+* K&R style braces for control flow, but braces on their own line for non-control flow (classes, enums, functions, etc.)
 ```c++
 #ifndef FOO_H
 #define FOO_H
