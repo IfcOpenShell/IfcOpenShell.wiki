@@ -1,4 +1,6 @@
-* Spaces (4) instead of tabs
+* no C++11 for now
+* use similar style for all languages
+* spaces (4) instead of tabs
 * `CONSTANTS_AND_MACROS`
 * `filenames_namespaces_classes_functions_and_variables`
 * `private_or_protected_member_variable_`
