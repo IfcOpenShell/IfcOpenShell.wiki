@@ -1,4 +1,5 @@
-* Keep code strictly C++03 for now
+* prefer British English instead of American
+* keep code strictly C++03 for now (C++11 after 0.5.0 release)
 * use similar style for all languages
 * spaces (4) instead of tabs
 * `CONSTANTS_AND_MACROS`
