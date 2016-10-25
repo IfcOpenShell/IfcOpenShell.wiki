@@ -1,8 +1,10 @@
+* note that the convention are currently rather mixed but the following are the conventions agreed upon and enforced after the 0.5.0 release
 * prefer British English instead of American
 * keep code strictly C++03 for now (C++11 after 0.5.0 release)
 * use similar style for all languages
 * spaces (4) instead of tabs
 * `CONSTANTS_AND_MACROS`
+* prefix macros that leak into client code (code using the IfcOpenShell libraries) with `IFC_`
 * `filenames_namespaces_classes_functions_and_variables`
 * `private_or_protected_member_variable_`
 * K&R style braces for control flow, but braces on their own line for non-control flow (classes, enums, functions, etc.)
