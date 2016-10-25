@@ -1,4 +1,4 @@
-* note that the convention are currently rather mixed but the following are the conventions agreed upon and enforced after the 0.5.0 release
+* note that the conventions used currently are rather mixed but the following conventions are agreed upon and enforced after the 0.5.0 release
 * prefer British English instead of American
 * keep code strictly C++03 for now (C++11 after 0.5.0 release)
 * use similar style for all languages
