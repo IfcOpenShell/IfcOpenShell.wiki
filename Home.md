@@ -25,7 +25,7 @@ A. In addition to the answer above: for SVG output, products are sliced at a hor
 
 Q. I'm having problems with e.g. c./IfcConvert ./Duplex_A_20110907.ifc --include=arg GlobalId 2O2Fr$t4X7Zf8NOew3FNld`
 
-A. An IFC GUID can contain dollar sign ($) and underscore (_) which can be problematic depending on platform the executable is run on. E.g. in Powershell use backtick (``) to escape the dollar sign, `2O2Fr``$t4X7Zf8NOew3FNld`.
+A. An IFC GUID can contain dollar sign ($) and underscore (_) which can be problematic depending on platform/system the executable is run on. E.g. in Powershell use backtick (\`) to escape the dollar sign, `` 2O2Fr`$t4X7Zf8NOew3FNld ``, and on *nix backslash can be used, `2O2Fr\$t4X7Zf8NOew3FNld`.
 
 
 ***
