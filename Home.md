@@ -4,7 +4,7 @@ Welcome to the IfcOpenShell wiki!
 
 Q. How can I output geometry and spaces?
 
-A. IfcConvert excludes spaces and opening elements by default. `--include --entities IfcSpace` means "include only spaces". In order to get regular geometry + spaces, use `--exclude --entities IfcOpeningElement`.
+A. IfcConvert excludes spaces and opening elements by default. `--include entities IfcSpace` means "include only spaces". In order to get regular geometry + spaces, use `--exclude entities IfcOpeningElement` *after* specifying the input and output files.
 
 ***
 
