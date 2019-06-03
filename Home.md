@@ -4,7 +4,7 @@ Welcome to the IfcOpenShell wiki!
 
 Q. 0.4, 0.5, 0.6, 0.7... Which version should I be using?
 
-A. 0.4 is deprecated. For more information, see https://github.com/IfcOpenShell/IfcOpenShell/issues/583
+A. 0.4 is deprecated. For more information regarding the other versions, see https://github.com/IfcOpenShell/IfcOpenShell/issues/583
 
 Q. How can I output geometry and spaces?
 
