@@ -2,7 +2,7 @@ Welcome to the IfcOpenShell wiki!
 
 # IfcConvert F.A.Q.
 
-Q. 0.4, 0.5, 0.6, 0.7... Which version should I be using?\
+Q. 0.4, 0.5, 0.6, 0.7... Which version should I be using?
 
 A. 0.4 is deprecated. For more information, see https://github.com/IfcOpenShell/IfcOpenShell/issues/583
 
