@@ -2,6 +2,10 @@ Welcome to the IfcOpenShell wiki!
 
 # IfcConvert F.A.Q.
 
+Q. 0.4, 0.5, 0.6, 0.7... Which version should I be using?\
+
+A. 0.4 is deprecated. For more information, see https://github.com/IfcOpenShell/IfcOpenShell/issues/583
+
 Q. How can I output geometry and spaces?
 
 A. IfcConvert excludes spaces and opening elements by default. `--include entities IfcSpace` means "include only spaces". In order to get regular geometry + spaces, use `--exclude entities IfcOpeningElement` *after* specifying the input and output files.
