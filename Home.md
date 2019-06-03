@@ -1,6 +1,6 @@
 Welcome to the IfcOpenShell wiki!
 
-# IfcConvert F.A.Q.
+# F.A.Q.
 ## General
 **Q.** 0.4, 0.5, 0.6, 0.7... Which version should I be using?
 
