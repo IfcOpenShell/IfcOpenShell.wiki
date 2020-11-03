@@ -1,3 +1,4 @@
+# C++
 * note that the conventions used currently are rather mixed but the following conventions are agreed upon and enforced after the 0.5.0 release
 * prefer British English instead of American
 * keep code strictly C++03 for now (C++11 after 0.5.0 release)
@@ -32,3 +33,18 @@ private:
 #endif
 
 ```
+# python
+## naming convention
+Naming should be [PEP8](https://www.python.org/dev/peps/pep-0008/) compliant.
+Also prefer using long descriptive variable names.
+
+## formatting
+Python files are processed with the popular opinionated code formatter [black](https://github.com/psf/black) which is PEP8 compliant.
+To avoid altering git blame. Formatting commits should be added to [.git-blame-ignore-revs](https://github.com/IfcOpenShell/IfcOpenShell/blob/v0.6.0/.git-blame-ignore-revs) file.
+
+To get correct git blame. Developers need to configure git with following command : `git config blame.ignoreRevsFile .git-blame-ignore-revs`.
+
+For more information check [#1057](https://github.com/IfcOpenShell/IfcOpenShell/issues/1057)
+
+## linting
+Using a linter like pylint or flake8 is advised. No official linter has been chosen yet.
