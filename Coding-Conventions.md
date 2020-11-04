@@ -41,6 +41,7 @@ Also prefer using long descriptive variable names.
 ## formatting
 Python files are processed with the popular opinionated code formatter [black](https://github.com/psf/black) which is PEP8 compliant.
 To avoid altering git blame. Formatting commits should be added to [.git-blame-ignore-revs](https://github.com/IfcOpenShell/IfcOpenShell/blob/v0.6.0/.git-blame-ignore-revs) file.
+Line length should be max 120 characters long. It is automatically set up for black it pyproject.toml
 
 To get correct git blame. Developers need to configure git with following command : `git config blame.ignoreRevsFile .git-blame-ignore-revs`.
 
