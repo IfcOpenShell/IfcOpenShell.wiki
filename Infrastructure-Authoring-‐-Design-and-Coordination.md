@@ -21,9 +21,9 @@ Accordingly, the goal of these infra additions will be to target the existing if
 | UI Element | Corresponding IFC Class(es) | Namespace | Notes |
 |--|--|--|--|
 | Points | IfcAnnotation | tbd | PredefinedType.SURVEY for existing points.  Potentially user-defined type .COGO. (coordinate geometry )for design points|
-| Terrain | IfcGeotechnicalAssembly | api.geometry (?) ||
-| Alignment | IfcAlignment / IfcAlignmentHorizontal | api.gemetry ||
-| Profile | IfcAlignmentVertical | api.geometry ||
+| Terrain | IfcGeotechnicalAssembly | tbd ||
+| Alignment | IfcAlignment / IfcAlignmentHorizontal | api.alignment ||
+| Profile | IfcAlignmentVertical | api.alignment ||
 | Corridor | IfcRoad | tbd ||
 | Typical Section | IfcRoadPart | api.profile | aka in industry as template component or subassembly|
 | Cross Sections | ? | api.drawing ||
