@@ -1,4 +1,4 @@
-# Design notes for Alignments API
+# Initial design
 
 Source folder (namespace):
 IfcOpenShell\src\ifcopenshell-python\ifcopenshell\api\alignment
