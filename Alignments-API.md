@@ -30,7 +30,8 @@ vclength = array of vertical curve lengths (must be >= 0, 0 means angle point, v
 `def create_alignment_representation(file,alignment)`
 
 Creates the geometric representation for horizontal and, if present, vertical alignment. Creates IfcCompositeCurve and 0 or more IfcGradientCurve. Does not create if they already exist.
-Removal Functions
+
+## Removal Functions
 
 `def remove_alignment(file,alignment)`
 
