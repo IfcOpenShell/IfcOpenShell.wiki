@@ -1,5 +1,8 @@
 # Initial design
 
+Overall goal: Keep it simple - develop an api for horizontal and vertical roadway/highway alignments. 
+Add rail (i.e. cant) later knowing that doing so may require breaking changes to the api.
+
 Source folder (namespace):
 IfcOpenShell\src\ifcopenshell-python\ifcopenshell\api\alignment
 
