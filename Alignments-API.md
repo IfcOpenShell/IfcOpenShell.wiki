@@ -3,12 +3,29 @@
 Overall goal: Keep it simple - develop an api for horizontal and vertical roadway/highway alignments. 
 Add rail (i.e. cant) later knowing that doing so may require breaking changes to the api.
 
-Source folder (namespace):
-IfcOpenShell\src\ifcopenshell-python\ifcopenshell\api\alignment
+Namespace: api.alignment 
+
+## Curve Segment Functions 
+These are the lowest level creation, editing functions. The higher level functions will be implemented by calling these functions. 
+
+`def create_alignment(bool: include_geometry)`
+Creates an IfcAlignment along with an empty IfcAlignmentHorizontal along with the IfcRelNests. This is the first function to call because all the segment functions need the alignment to which segments are added. 
+
+`def end_alignment`
+Ends the alignment by adding the zero-length segment. If a geometric representation is associated with the alignment, the zero length segment is added as well. End point and tangent direction is computed from last segment. Use `add_segment` to manually end an alignment. 
+
+`def add_segment(alignment,segment_parameters)`
+Adds a segment to the alignment. If the alignment has a geometric representation, an IfcCurveSegment is created and added to the IfcCompositeCurve. 
+alignment is an IfcAlignmentHorizontal, IfcAlignmentVertical, or IfcAlignmentCant. 
+segment_parameters are the IfcAlignmentSegment parameters 
+
+`def edit_segment(segment,segment_parameters)`
+Revises the parameters of a previously defined segment. 
+Don’t love this function - how will the segments before and after this segment be adjusted to maintain end-start point continuity and tangential continuity?
 
 ## Creation Functions
 
-`def add_horizontal_alignment(file,optional:name,optional:description,array[x,y] points, array[double] radii, optional: bool include_geometry=true)`
+`def create_horizontal_alignment_from_tangents_and_radii(file,optional:name,optional:description,array[x,y] points, array[double] radii, optional: bool include_geometry=true)`
 
 Adds a horizontal alignment to the file
 points = array of PB, PIs, EP (begin point, intersection points, end point)
@@ -17,6 +34,8 @@ include_geometry = if true, creates geometric representation as IfcComposuteCurv
 
 `def add_alignment(file,optional:name,optional:description,array[x,y] points, array[double] radii, array[d,z] vpoints, array[double] vclength, optional bool include_geometry=true)`
 
+**Maybe don’t want this function-see next function**
+
 Adds a horizontal and vertical aligment ot the file
 points = array of PB, PIs, EP
 radii = array of curve radii (must be >=0, 0 means angle point), radii.size() = points.size()-2)
@@ -24,7 +43,8 @@ vpoints = array of VPB, VPIs, and VEP (vertical begin point, vertical PIs, verti
 vclength = array of vertical curve lengths (must be >= 0, 0 means angle point, vclength.size() = vpoints.size()-2)
 include_geometry = if true, creates geometric representation as IfcComposuteCurve + IfcGradientCurve, otherwise only business logic is created
 
-`def add_profile(file,optional:name,optional:description,alignment,array[d,z] vpoints, array[double] vclength)`
+
+`def add_vertical_alignment_with_gradients_and_parabolic_transitions(file,optional:name,optional:description,alignment,array[d,z] vpoints, array[double] vclength)`
 
 Adds a profile to a previously defined alignment. Automatically creats IfcGradientCurve if alignment as an associated IfcCompositeCurve
 vpoints = array of VPB, VPIs, and VEP
