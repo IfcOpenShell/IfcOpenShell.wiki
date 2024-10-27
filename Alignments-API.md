@@ -70,11 +70,11 @@ We should probably have some edit functions, but I think this will be a little t
 
 ## Other Functions
 
-`def add_stationing(file,alignment,start_station)`
+`def add_stationing(file,alignment,start_station,optional:increment)`
 
-Creates an IfcReferent .STATION. with Pset_Stationing and positions it at the start of the alignment
+Creates an IfcReferent .STATION. with Pset_Stationing and positions it at the start of the alignment. If increment is provided, IfcReferent with .REFERENCEMARKER. are created along the alignment at the specified increment. Short IfcAnnotation lines perpendicular to the alignment are created for visual representation. 
 
-`def add_referents(file,alignment)`
+`def add_alignment_referents(file,alignment)`
 
 Defines IfcReferent .REFERENCEMARKER. for key points along the horizontal alignment such as TS, SC, PC, CS, PT, and ST
 This isn't well thought out yet. Maybe do the same for vertical profile in the same or in a different function
