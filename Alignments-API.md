@@ -5,17 +5,20 @@ Add rail (i.e. cant) later knowing that doing so may require breaking changes to
 
 Namespace: api.alignment 
 
+## Alignment/Profile classes
+Would it be better to have alignment and vertical profile class/object rather than a bunch of functions? One benefit would be to automatically end with the zero-length segments when the alignment is added to a model.
+
 ## Curve Segment Functions 
-These are the lowest level creation, editing functions. The higher level functions will be implemented by calling these functions. 
+These are the lowest level creation, editing functions. The higher-level functions will be implemented by calling these functions. 
 
-`def create_alignment(bool: include_geometry)`
-Creates an IfcAlignment along with an empty IfcAlignmentHorizontal along with the IfcRelNests. This is the first function to call because all the segment functions need the alignment to which segments are added. 
+`def create_alignment()`
+Creates an IfcAlignment along with an empty IfcAlignmentHorizontal nested to the alignment with IfcRelNests. This is the first function to call because all the segment functions need the alignment to which segments are added. An IfcCompositeCurve geometric representation is also created. The composite curve does not contain any IfcCurveSegment. It is expected that you will call `add_segment` to populate the alignment and `end_alignment` to create the zero-length ending segment
 
-`def end_alignment`
+`def end_alignment(alignment)`
 Ends the alignment by adding the zero-length segment. If a geometric representation is associated with the alignment, the zero length segment is added as well. End point and tangent direction is computed from last segment. Use `add_segment` to manually end an alignment. 
 
 `def add_segment(alignment,segment_parameters)`
-Adds a segment to the alignment. If the alignment has a geometric representation, an IfcCurveSegment is created and added to the IfcCompositeCurve. 
+Adds a segment to the alignment. An IfcCurveSegment is created and added to the IfcCompositeCurve. 
 alignment is an IfcAlignmentHorizontal, IfcAlignmentVertical, or IfcAlignmentCant. 
 segment_parameters are the IfcAlignmentSegment parameters 
 
@@ -25,14 +28,16 @@ Don’t love this function - how will the segments before and after this segment
 
 ## Creation Functions
 
-`def create_horizontal_alignment_from_tangents_and_radii(file,optional:name,optional:description,array[x,y] points, array[double] radii, optional: bool include_geometry=true)`
+`def create_horizontal_alignment_from_tangents_and_radii(file,optional:name,optional:description,array[x,y] points, array[double] radii)`
 
 Adds a horizontal alignment to the file
 points = array of PB, PIs, EP (begin point, intersection points, end point)
 radii = array of curve radii (must be >=0, 0 means angle point), radii.size() = points.size() - 2)
-include_geometry = if true, creates geometric representation as IfcComposuteCurve, otherwise only business logic is created
 
-`def add_alignment(file,optional:name,optional:description,array[x,y] points, array[double] radii, array[d,z] vpoints, array[double] vclength, optional bool include_geometry=true)`
+**Maybe this function returns an alignment object rather than building the alignment in the file.** The returned alignment object can then modified with additional edits. Once editing is done, we would then call a function `add_alignment_to_file(file,alignment)` or `alignment.add_to_file(file)`. This could automatically add the zero-length segments, if not previously defined.
+
+
+`def add_alignment(file,optional:name,optional:description,array[x,y] points, array[double] radii, array[d,z] vpoints, array[double] vclength)`
 
 **Maybe don’t want this function-see next function**
 
@@ -41,7 +46,6 @@ points = array of PB, PIs, EP
 radii = array of curve radii (must be >=0, 0 means angle point), radii.size() = points.size()-2)
 vpoints = array of VPB, VPIs, and VEP (vertical begin point, vertical PIs, vertical end point)
 vclength = array of vertical curve lengths (must be >= 0, 0 means angle point, vclength.size() = vpoints.size()-2)
-include_geometry = if true, creates geometric representation as IfcComposuteCurve + IfcGradientCurve, otherwise only business logic is created
 
 
 `def add_vertical_alignment_with_gradients_and_parabolic_transitions(file,optional:name,optional:description,alignment,array[d,z] vpoints, array[double] vclength)`
@@ -52,7 +56,7 @@ vclength = array of vertical curve lengths (must be >= 0, 0 means angle point, v
 
 `def create_alignment_representation(file,alignment)`
 
-Creates the geometric representation for horizontal and, if present, vertical alignment. Creates IfcCompositeCurve and 0 or more IfcGradientCurve. Does not create if they already exist.
+Creates the geometric representation for horizontal and, if present, vertical alignment. Creates IfcCompositeCurve and 0 or more IfcGradientCurve. Does not create if they already exist. This would be a useful function for alignments read in from an IFC file that don't have geometric representations.
 
 ## Removal Functions
 
