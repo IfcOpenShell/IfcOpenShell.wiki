@@ -36,7 +36,7 @@ Industry Foundation Classes (IFC) offer the ability for rich information exchang
 
 ### Details
 
-Alignment import (read) capabilities have been added to IfcOpenShell and have reached a state of maturity such that the next logic step is to enable alignment authoring (write) capabilities.  
+Alignment import (read) capabilities have been added to IfcOpenShell and the Bonsai add-in for Blender. They have reached a state of maturity such that the next logic step is to enable alignment authoring (write) capabilities.  
 
 ### Expected Outcome
 
@@ -56,7 +56,7 @@ Medium
 
 ##### Medium (175 h)
 
-The participant focuses on authoring horizontal alignments via the PI method.  This could be via interactive icons or primarily through a table-based interface.  The user would need to be able to add, edit, and remove PI (point of intersection) points.  Additionally the user would need to be able to adjust the radius that corresponds to each PI point.
+The participant focuses on authoring horizontal alignments via the PI method.  This could be via interactive icons or primarily through a table-based interface.  The user would need to be able to add, edit, and remove PI (point of intersection) points.  Additionally the user would need to be able to adjust the radius that corresponds to each PI point. Though not strictly required for this project, the authoring tool would also enable definition and editing of entry and exit transition curve type (clothoid, sine spiral, polynomial spiral, etc.) and length.
 
 ##### Long (350 h)
 
@@ -69,3 +69,11 @@ Potential mentors: Richard Brice @RickBrice & Scott Lecher @civilx64
 Organization website: https://ifcopenshell.org
 
 Communication channels: https://github.com/IfcOpenShell/IfcOpenShell/discussions
+
+Technical resources:
+
+https://docs.bonsaibim.org/guides/development/index.html
+
+[Blender 4.3: Precise Modeling for Architecture, Engineering, and 3D Printing](https://a.co/d/cdryOQQ)
+
+[Python Scripting in Blender](https://a.co/d/3us1PuT)
