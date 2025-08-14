@@ -1,11 +1,3 @@
-### Blenderbim 211022 (Stable Version)
-
-<a href="https://linkify.me/AX3Zgxa"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/AX3Zgxa">Blenderbim for Windows</a>
-
-<a href="https://github.com/IfcOpenShell/IfcOpenShell/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/IfcOpenShell/IfcOpenShell/releases">Blenderbim for Mac</a>
-
-<a href="https://github.com/IfcOpenShell/IfcOpenShell/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/IfcOpenShell/IfcOpenShell/releases">Blenderbim for Linux</a>
-
 ## General
 **Q.** 0.4, 0.5, 0.6, 0.7... Which version should I be using?
 
